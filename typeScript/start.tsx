@@ -23,3 +23,17 @@ console.log(add("10", 20));
 // reasons
 // reason1: Catch errors during development
 // reason2: knwo what data you are working with 
+
+type user = {
+    name: string,
+    email: string, 
+    age: number,
+}
+
+const User: user = {
+    name: "Peeyush", 
+    email: "peeyush22@gmail.com",
+    age: 10
+};
+
+console.log(User);
