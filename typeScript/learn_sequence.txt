@@ -1,0 +1,4 @@
+what is typeScript ? 
+why we need it ? 
+javaSript v/s TypeScript
+Type Annotations vs Type Inference
