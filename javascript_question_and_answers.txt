@@ -24,4 +24,5 @@ answer -> type coercion we are taking to differnt datatype and perform opertaion
 Question 8 -> What is strict mode?
 answer -> basically js was build in 15 days so their are lot of problems in js so with teh help of strict mode we can solve it. 
 
-
+QUestion 9 -> Difference between var, let, and const?
+answer -> let 
