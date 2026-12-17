@@ -51,4 +51,30 @@ let name: string = "Peeyush";
 // kab question ye h bina es ke bhi tho kaam chal sakta thaa na tho es ka kya kaam h
 // es ka kaam ye h ki jab hum ko function parameters, Api data structure and important varibale create karna ho
 
-// we
+// we create an Order managemnt example
+
+type order = {
+    orderId: number, // ye hoga annotation 
+    customerName: string, 
+    amount: number, 
+    isPaid: boolean
+}
+
+const Order: order = {
+    orderId: 1, 
+    customerName: "Peeyush", 
+    amount: 1000, 
+    isPaid: true,
+}
+
+// ab tho hum manually datatype assigned kar rahe h but typescript me ye bhi hota h ki typeScript automatically identifies teh data type of a variable 
+// based on the value assignment to it. 
+// for example 
+let discount = 100;
+let finalAmount = Order.amount - discount;
+
+// jo rember rakhana h app ko
+// type annotation = when you tell TypeScript the type
+// type Inference  = TypeScript figures out the type itself.
+
+// ok now we are moving to over the 
