@@ -37,3 +37,18 @@ const User: user = {
 };
 
 console.log(User);
+
+
+// ok let start Type Annotations vs Type Inference
+// ok what is the meaning of type annotation is that ki hum typescript ko clearly batata h ki variable 
+// type kya hoga
+
+// for example
+
+let age: number =  21;
+let name: string = "Peeyush";
+
+// kab question ye h bina es ke bhi tho kaam chal sakta thaa na tho es ka kya kaam h
+// es ka kaam ye h ki jab hum ko function parameters, Api data structure and important varibale create karna ho
+
+// we
