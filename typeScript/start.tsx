@@ -77,4 +77,45 @@ let finalAmount = Order.amount - discount;
 // type annotation = when you tell TypeScript the type
 // type Inference  = TypeScript figures out the type itself.
 
-// ok now we are moving to over the 
+// ok now we are moving to over the next topic array and tuples 
+
+// how to create an array
+let prices: number[] = [100, 200, 300];
+
+prices.push(400);
+prices.push( "500"); // that is an Error
+
+// array of object
+ 
+type Product = { 
+    id: number;
+    name: string;
+    price: number;
+};
+
+const products: Product[] = [
+
+]
+
+// tuples is an array where each position has a predefined type.
+
+// now we have to create tasks 
+// task A: array
+
+type product = {
+    id: number, 
+    name: string, 
+    price: number,
+}
+
+const Products: product[] = [
+    {
+        id: 1,
+        name: "Peeyush", 
+        price: 1000
+    }, 
+    
+]
+
+
+// ab tuple vala tasks 
