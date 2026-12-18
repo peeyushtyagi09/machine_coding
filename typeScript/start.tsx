@@ -145,3 +145,27 @@ let payment: paymentMethod =
 
 // Order managemnet system
 
+
+// type v/s interface
+
+// Optional properties -> es ka matlab hota h ki hum ko agar koi property optional me
+
+// ok now we have create a project
+
+type Product = {
+    readonly id: number, 
+    name: string, 
+    price: number, 
+    description?: string, 
+    discount: number
+}
+
+// nxt that ki hum ko javascript me nested object create karna thaa ok 
+
+
+// what is literal types casting is that ki hum us ko kais value se restricted kar rahe h
+
+let status: "success" = "success";
+status = 'failed';
+type Staus = "success" | "failed" | "pending";
+
