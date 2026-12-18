@@ -169,3 +169,74 @@ let status: "success" = "success";
 status = 'failed';
 type Staus = "success" | "failed" | "pending";
 
+// what is the meaing generics -> allow us to create reusable function, classes, and interfaces 
+
+function getValue<T>(value: T): T {
+    return value;
+}
+// their we are creating a generic function
+
+// now we are calling a generic function
+
+let num = getValue<number>(100);
+let name = getValue<string>("Vaishvani");
+let isActive = getValue<boolean>(true);
+
+// what is the real backend exmaple: API Response
+
+type api<T> = {
+    success: boolean;
+    message: string;
+};
+
+type User = {
+    id: number;
+    name: string;
+};
+
+type Product = {
+    id: number;
+    name: string;
+    price: number;
+}
+
+// ek multiple generics bhi hota h 
+
+// Practice Assignment
+
+// Create a generic function
+
+function returnValue<T>(value: T): T{
+    return value;
+}
+
+let num = returnValue<number>(100);
+let names = returnValue<string>("Peeyush");
+let check = returnValue<boolean>(true);
+
+// Task 2: create a generic array function 
+// i does not know how to do it
+
+
+// tasks 3: Create a generi API response
+type api<T> = {
+    success: boolean;
+    data: T;
+    message: string;
+};
+
+type User = {
+    id: number;
+    name: string;
+};
+
+type Product = {
+    id: number;
+    name: string;
+    price: number;
+}
+
+const UserReponse: Api<User> = {
+    success: true.
+    
+}
