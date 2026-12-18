@@ -119,3 +119,18 @@ const Products: product[] = [
 
 
 // ab tuple vala tasks 
+
+// any means TypeScript to stop checking the type of a variable. 
+let value: any = 10;
+value = "peeyush";
+value = true;
+
+// next hamare pass h unknown
+// e me ye hota h jab hum ko nahi pata h ki variable ka type kya h
+
+let value: unknown = 100;
+value = "Peeyush";
+value = true;
+
+// and next pata h hamre pass void jo ki hum starting use karte he aa rahe h
+
