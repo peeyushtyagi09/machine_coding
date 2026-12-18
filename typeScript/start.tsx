@@ -134,3 +134,14 @@ value = true;
 
 // and next pata h hamre pass void jo ki hum starting use karte he aa rahe h
 
+// imagine users can pay using different payment methods
+
+type PaymentMethod = "UPI" | "CARD" | "CASH";
+let payment: paymentMethod = 
+
+// union ka kaam ye bhi ho sakata h ki hum ne admin create kiye or Customer bhi and fir hum ye bol rahe h ki user customer and admin dono ho sakata h 
+
+
+
+// Order managemnet system
+
