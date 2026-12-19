@@ -238,5 +238,28 @@ type Product = {
 
 const UserReponse: Api<User> = {
     success: true.
-    
+
 }
+
+// what is the difference between type and interface
+// -> Dono object ka structure define kar sakte hain. 
+
+// differance one is
+// -> if we use interface and we create 
+
+
+// topic 25: keyof and typeof
+// keyof -> extracts all the property names (keys) of an o
+// and type of ka tho app tho bata he hoga
+
+type Check<T> = T extends string ? "string" : "Not String";
+
+// mapped Type Syntax
+
+// -> in simple worss, instead of manually writting the same 
+
+
+// -> samajh nhi aa raha h bad me kar lunga
+
+// next topic Literal Types and ye tho same javascript jaisa he h 
+
