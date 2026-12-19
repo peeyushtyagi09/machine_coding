@@ -263,3 +263,11 @@ type Check<T> = T extends string ? "string" : "Not String";
 
 // next topic Literal Types and ye tho same javascript jaisa he h 
 
+// partial -> ye sab ko optinal kar deta h.
+type User = {
+    id: number;
+    name: string;
+    email: string;
+};
+
+type UpdateUser = Partial<User>;
