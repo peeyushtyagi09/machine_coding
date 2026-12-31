@@ -35,3 +35,18 @@ he src folder me redis.ts folder create kar lena ge jis me hum
 fir jo banaya h us ko ts server file me import kar and ek test connection bhi create kar lo 
 
 // next hum ko Redis ki commands bhi dekhni h
+
+// hum ko redis ka CLI bhi tho 
+--> that is the location of Redis CLI executable 
+that is the command -> & "C:\Program Files\Redis\redis-cli.exe"
+--> redis-cli.ex == tool that lets us execute Redis commands
+
+---> commands
+
+1. SET - Store data
+2. GET - Retrive data
+3. DEL - Delete data
+4. EXPIRE - Set expiration time 
+5. TTL - check remaining time
+
+// ab hum create karenge actual project ..
