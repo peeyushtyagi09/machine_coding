@@ -17,3 +17,7 @@ B. Redirect URL ----> User visits /abc123 -> backend searches Redis for abc123 -
 . Memurai - runs the Redis server on Windows. 
 . ioredis - TypeScript library to communicate with Redis. 
 . Node.js + TypeScript + Express - Our Backend
+
+
+// let understand tsconfig.json -> ye ek configuration file h TypeScript compiler(tsc). ab es ka kaam kya hota h
+ki ye typeScript ko batata h ki how to compile our .ts files into .js files.
