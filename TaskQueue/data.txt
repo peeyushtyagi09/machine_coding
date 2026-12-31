@@ -1,3 +1,19 @@
 hum ko ek baackend system where users can submit and system processes kare un ko background me instead of blocking the API
 
 // first hum ko server create karna h us ke liye  express install karna h  
+// huhum ek url shortener create kar rahe h 
+
+tech we are using is -> TypeScript, Node.js, Express.js, Redis, ioredis
+
+
+what is the flow of the project
+A. Shorten Url ----> User send a long URL -> Backend recevies the URL -> TypeScript generates a 
+unique short code -> Redis stores the mapping.
+
+B. Redirect URL ----> User visits /abc123 -> backend searches Redis for abc123 -> Redis retuwn the original URL
+-> Backend redirects the user to that URL.
+
+
+. Memurai - runs the Redis server on Windows. 
+. ioredis - TypeScript library to communicate with Redis. 
+. Node.js + TypeScript + Express - Our Backend
