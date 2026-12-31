@@ -21,3 +21,17 @@ B. Redirect URL ----> User visits /abc123 -> backend searches Redis for abc123 -
 
 // let understand tsconfig.json -> ye ek configuration file h TypeScript compiler(tsc). ab es ka kaam kya hota h
 ki ye typeScript ko batata h ki how to compile our .ts files into .js files.
+
+// how to typeScript server -> simple h jaise hum js ka server create karte h same vaise he h
+// ab question ye h ki hum TypeScript se Redis se connect Kaise karega ok. 
+
+--> us ko connect karne ka step bhi simple h first hum ne ts ka server tho create he kar liya thaa bs us
+he src folder me redis.ts folder create kar lena ge jis me hum
+----> import karnge redis ko
+---> connect create karnege 
+
+// hum ko ioredis import karna hoga redis nhi, ye bo client h jo ki communicates karta h with your Redis server.
+
+fir jo banaya h us ko ts server file me import kar and ek test connection bhi create kar lo 
+
+// next hum ko Redis ki commands bhi dekhni h
